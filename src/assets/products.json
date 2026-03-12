@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "price": 150,
+    "image": "https://via.placeholder.com/300x200/ff6b35/ffffff?text=🍎+Apple",
+    "category": "Fruits",
+    "description": "Fresh red apple from Kashmir"
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "price": 50,
+    "image": "https://via.placeholder.com/300x200/ffeaa7/000000?text=🍌+Banana",
+    "category": "Fruits",
+    "description": "Yellow ripe banana"
+  },
+  {
+    "id": 3,
+    "name": "Mango",
+    "price": 200,
+    "image": "https://via.placeholder.com/300x200/ffcc00/000000?text=🥭+Mango",
+    "category": "Fruits",
+    "description": "Sweet tropical mango"
+  },
+  {
+    "id": 4,
+    "name": "Orange",
+    "price": 120,
+    "image": "https://via.placeholder.com/300x200/ffa500/ffffff?text=🍊+Orange",
+    "category": "Fruits",
+    "description": "Juicy orange"
+  },
+  {
+    "id": 5,
+    "name": "Pineapple",
+    "price": 180,
+    "image": "https://via.placeholder.com/300x200/ffff00/000000?text=🍍+Pineapple",
+    "category": "Fruits",
+    "description": "Tropical pineapple"
+  },
+  {
+    "id": 6,
+    "name": "Grapes",
+    "price": 160,
+    "image": "https://via.placeholder.com/300x200/9370db/ffffff?text=🍇+Grapes",
+    "category": "Fruits",
+    "description": "Fresh green grapes"
+  },
+  {
+    "id": 7,
+    "name": "Classic Fruit Salad",
+    "price": 250,
+    "image": "https://via.placeholder.com/300x200/98fb98/000000?text=🥗+Fruit+Salad",
+    "category": "Salads",
+    "description": "Mix of fresh seasonal fruits"
+  },
+  {
+    "id": 8,
+    "name": "Tropical Fruit Mix",
+    "price": 300,
+    "image": "https://via.placeholder.com/300x200/00ced1/ffffff?text=🌴+Tropical+Mix",
+    "category": "Salads",
+    "description": "Tropical fruits salad"
+  },
+  {
+    "id": 9,
+    "name": "Premium Dry Fruit Salad",
+    "price": 350,
+    "image": "https://via.placeholder.com/300x200/d2691e/ffffff?text=🥜+Dry+Fruits",
+    "category": "Salads",
+    "description": "Premium dry fruits mix"
+  },
+  {
+    "id": 10,
+    "name": "Orange Juice",
+    "price": 150,
+    "image": "https://via.placeholder.com/300x200/ffa500/ffffff?text=🧃+Orange+Juice",
+    "category": "Juices",
+    "description": "Fresh orange juice"
+  },
+  {
+    "id": 11,
+    "name": "Mango Juice",
+    "price": 180,
+    "image": "https://via.placeholder.com/300x200/ffcc00/000000?text=🥭+Mango+Juice",
+    "category": "Juices",
+    "description": "Sweet mango juice"
+  },
+  {
+    "id": 12,
+    "name": "Mixed Fruit Juice",
+    "price": 200,
+    "image": "https://via.placeholder.com/300x200/32cd32/ffffff?text=🍹+Mixed+Juice",
+    "category": "Juices",
+    "description": "Mix of seasonal fruit juices"
+  }
+]

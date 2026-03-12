@@ -1,0 +1,20 @@
+<section class="section">
+  <div class="container">
+    <h2>Refreshing Fruit Juices</h2>
+    <div class="filters">
+      <input type="text" placeholder="Search juices..." (input)="onSearch($event)" />
+      <input type="number" placeholder="Max Price" (input)="onPriceChange($event)" min="0" step="0.01" />
+    </div>
+    <div class="grid">
+      <div class="card" *ngFor="let product of filteredProducts; let i = index" [style.animation-delay.ms]="i * 100">
+        <img [src]="product.image" [alt]="product.name" />
+        <div class="card-content">
+          <h3>{{product.name}}</h3>
+          <p>{{product.description}}</p>
+          <p class="price">₹{{product.price}}</p>
+          <button (click)="addToCart(product)" class="btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

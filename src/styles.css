@@ -1,0 +1,13 @@
+html,body{
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* Smooth scrolling helper for anchor navigation */
+section:target {
+  scroll-margin-top: 80px; /* account for sticky navbar */
+}

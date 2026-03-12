@@ -1,0 +1,22 @@
+<nav class="navbar">
+  <div class="container">
+    <a routerLink="/" class="logo">
+      <div class="logo-container">
+        <img src="assets\Fruitingo_logo2.png" alt="fruitingo logo" class="logo-img" />
+        <span class="logo-text">Fruitingo</span>
+      </div>
+    </a>
+    <ul class="nav-menu" [class.active]="isMenuOpen">
+      <li><a routerLink="/">Home</a></li>
+      <li><a routerLink="/cart">Cart ({{cartCount}})</a></li>
+      <li *ngIf="isOwner"><a routerLink="/admin">Admin</a></li>
+      <li *ngIf="!username"><a routerLink="/login">Login</a></li>
+      <li *ngIf="username" class="username">Hello, {{ username }} <a (click)="logout()">Logout</a></li>
+    </ul>
+    <div class="hamburger" (click)="toggleMenu()">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+  </div>
+</nav>
